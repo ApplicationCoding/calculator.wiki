@@ -1,5 +1,5 @@
 Welcome to the calculator wiki!
 
-The current version of Calculator: v1.5.2
+The current version of Calculator: v1.5.3
 
-News: Calculator v1.5.2 is now released! See 'updates.txt' to see the list of new features. Calculator v1.5.3 is in development. Release date is at December 31, 2021.
+News: Calculator v1.5.3 is now released! Please click this link to download the app: [Calculator v1.5.3](https://github.com/ApplicationCoding/calculator/releases/tag/v1.5.3). See the 'updates.txt' file to see new features and updates. Calculator v1.6.0 is in development and is scheduled to be released on February 2, 2022.
