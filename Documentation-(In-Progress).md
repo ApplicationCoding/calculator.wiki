@@ -8,9 +8,15 @@ This app is able to perform the 4 basic math operations: Addition, Subtraction, 
 
 ## Commands
 An advantage of this app is that it doesn't only perform math operations, commands are also performable by this app. These are the commands that you can use for the app:
+
 about = shows the version of the app
+
 help = shows all the available commands
-extra msg = lets the user read extra or more messages by calculator
+
+extra msg = lets the user read extra or more messages by Calculator
+
 re-calculate = the calculator will start again and re-calculate without re-opening the application.
+
 updates = See new features for the current version of the app.
+
 exit = closes the calculator console app
