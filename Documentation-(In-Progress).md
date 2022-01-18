@@ -8,12 +8,9 @@ This app is able to perform the 4 basic math operations: Addition, Subtraction, 
 
 ## Commands
 An advantage of this app is that it doesn't only perform math operations, commands are also performable by this app. These are the commands that you can use for the app:
-1. Some `Console.WriteLine()` messages were changed.
-2. Code refinements.
-3. Files that do not improve the app were removed.
-4. The command called **"updates"** can now be seen at the **"help"** command.
-5. The **"updates"** command is now functioning.
-6. Update message printed by the "updates" command
-7. Replace **'about'** with '**updates'**
-8. Revise the message after the user calculates
-9. Change the title of the calculator window to 'Calculator' instead of the file path of the app.
+about = shows the version of the app
+help = shows all the available commands
+extra msg = lets the user read extra or more messages by calculator
+re-calculate = the calculator will start again and re-calculate without re-opening the application.
+updates = See new features for the current version of the app.
+exit = closes the calculator console app
