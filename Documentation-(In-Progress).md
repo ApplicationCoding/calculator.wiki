@@ -1,6 +1,6 @@
 Welcome to the documentation of Calculator! Everything written here only applies to the latest version of the app but some still apply to old Calculator versions.
 
-## IOverview
+## Overview
 Calculator is a console-based calculator. The first version was released last year in September or October. The latest version is v1.5.3.
 
 ## Math Operations
