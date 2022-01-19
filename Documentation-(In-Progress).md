@@ -20,3 +20,8 @@ re-calculate = the calculator will start again and re-calculate without re-openi
 updates = See new features for the current version of the app.
 
 exit = closes the calculator console app
+
+## All Features
+1. Performs all four (4) basic math operations.
+2. Performs commands (about, help, extra msg, etc.)
+3. Can re-calculate after calculating a number/s.
