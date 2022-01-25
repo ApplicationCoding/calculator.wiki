@@ -1,7 +1,7 @@
 Welcome to the documentation of Calculator! Everything written here only applies to the latest version of the app but some still apply to old Calculator versions.
 
 ## Overview
-Calculator is a console-based calculator. The first version was released last year in September or October. The latest version is v1.5.3.
+Calculator is a console-based calculator. The first version was released last year in September or October. The latest version is v1.6.0.
 
 ## Math Operations
 This app is able to perform the 4 basic math operations: Addition, Subtraction, Multiplication, and Division. The current limitation, for now, is that it isn't able to perform more math operations but only the 4 basic operations.
@@ -18,6 +18,8 @@ extra msg = lets the user read extra or more messages by Calculator
 re-calculate = the calculator will start again and re-calculate without re-opening the application.
 
 updates = See new features for the current version of the app.
+
+operations = Lets the user see math operations that Calculator can perform (New)
 
 exit = closes the calculator console app
 
