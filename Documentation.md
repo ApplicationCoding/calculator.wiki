@@ -1,10 +1,10 @@
-Welcome to the documentation of Calculator! Everything written here only applies to the latest version of the app but some still apply to old Calculator versions.
+Welcome to the documentation of Console Calculator! Everything written here only applies to the latest version of the app but some still apply to older versions.
 
 ## Overview
-Calculator is a console-based calculator. The first version was released last year in September or October. The latest version is v1.6.0.
+Console Calculator is a console-based calculator. The first version was released last year in September or October. The latest version is v1.6.1.
 
 ## Math Operations
-This app is able to perform the 4 basic math operations: Addition, Subtraction, Multiplication, and Division. The current limitation, for now, is that it isn't able to perform more math operations but only the 4 basic operations.
+This application is able to perform 4 basic math operations: Addition, Subtraction, Multiplication, and Division. The current limitation, for now, is that it isn't able to perform more math operations but only the 4 basic operations.
 
 ## Commands
 An advantage of this app is that it doesn't only perform math operations, commands are also performable by this app. These are the commands that you can use for the app:
