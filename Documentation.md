@@ -19,7 +19,7 @@ re-calculate = the calculator will start again and re-calculate without re-openi
 
 updates = See new features for the current version of the app.
 
-operations = Lets the user see math operations that Calculator can perform (New)
+operations = Lets the user see math operations that Calculator can perform
 
 exit = closes the calculator console app
 
