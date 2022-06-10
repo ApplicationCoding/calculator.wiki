@@ -1,6 +1,6 @@
 Welcome to the calculator wiki!
 
-The current version of Console Calculator: v1.6.1
+The current released version of Console Calculator: v1.6.1
 
 Please click the following pages on the sidebar to continue with the documentation.
 
